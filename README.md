@@ -11,16 +11,16 @@
 ## 截图
 
 ### 1. 首页（工作入口）
-![首页工作入口](docs/screenshots/home-hero.png)
+![首页工作入口](docs/screenshots/home-ui.png)
 
-### 2. 封面配图示例
-![封面配图示例](docs/screenshots/cover-example.png)
+### 2. 工作台：排版发布
+![工作台排版发布](docs/screenshots/workspace-publisher-ui.png)
 
-### 3. 正文配图示例
-![正文配图示例](docs/screenshots/illustration-example-1.png)
+### 3. 工作台：文章抓取
+![工作台文章抓取](docs/screenshots/workspace-fetcher-ui.png)
 
-### 4. 订阅监控面板
-![订阅监控面板](docs/screenshots/watch-dashboard.jpg)
+### 4. 工作台：订阅监控
+![工作台订阅监控](docs/screenshots/workspace-watch-ui.png)
 
 ## 核心能力
 
