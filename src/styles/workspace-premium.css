@@ -1,0 +1,1024 @@
+/* 
+  Workspace Ultra-Premium Dark Mode 鈥?鍏ㄩ噺瑕嗙洊鐗?  瑕嗙洊鎵€鏈夊唴灞傜櫧鑹茬粍浠讹紝缁熶竴娣辫壊姣涚幓鐠冪編瀛?*/
+
+/* ========== 1. 鏍瑰鍣?& 鍏ㄥ眬鍙橀噺 ========== */
+.workspace-shell[data-color-mode="dark"] {
+  --bg-dark: #0a0a0f; /* 娣遍們杩戦粦 */
+  --surface-dark: rgba(18, 18, 26, 0.75); /* 闈㈡澘搴曡壊 */
+  --surface-card: rgba(255, 255, 255, 0.04); /* 鍗＄墖/鍖哄潡搴曡壊 */
+  --surface-card-hover: rgba(255, 255, 255, 0.07); /* 鍗＄墖鎮诞 */
+  --border-dark: rgba(255, 255, 255, 0.08); /* 寰急杈规 */
+  --border-strong: rgba(255, 255, 255, 0.14); /* 杈冨己杈规 */
+  --text-dark: #e4e4e7; /* 涓绘枃瀛?*/
+  --text-muted: rgba(161, 161, 170, 0.85); /* 杈呭姪鐏版枃瀛?*/
+  --primary-accent: #818cf8; /* 鏌斿拰闈涜摑 */
+  --primary-glow: rgba(129, 140, 248, 0.35); /* 鎸夐挳鍏夋檿 */
+
+  min-height: 100vh;
+  background: var(--bg-dark) !important;
+  color: var(--text-dark) !important;
+  color-scheme: dark;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei UI", sans-serif !important;
+}
+
+/* 鑳屾櫙寰急缃戞牸鍙犲姞 */
+.workspace-shell[data-color-mode="dark"]::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 10%, transparent 70%);
+  z-index: 0;
+}
+
+
+/* ========== 2. 椤堕儴瀵艰埅鏍?========== */
+.workspace-shell[data-color-mode="dark"] .workspace-topbar {
+  background: rgba(10, 10, 15, 0.65) !important;
+  backdrop-filter: blur(28px) saturate(1.3) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(1.3) !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+  z-index: 50;
+  position: relative;
+}
+
+.workspace-shell[data-color-mode="dark"] .brand-link {
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .workspace-brand span {
+  color: var(--text-muted) !important;
+}
+
+/* Tab 鏍?*/
+.workspace-shell[data-color-mode="dark"] .workspace-tabs {
+  background: rgba(255,255,255,0.04) !important;
+  border: 1px solid var(--border-dark) !important;
+  border-radius: 12px !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .tab-button {
+  color: var(--text-muted) !important;
+  background: transparent !important;
+}
+.workspace-shell[data-color-mode="dark"] .tab-button:hover {
+  color: #fff !important;
+  background: rgba(255,255,255,0.06) !important;
+}
+.workspace-shell[data-color-mode="dark"] .tab-button.active {
+  background: color-mix(in srgb, var(--primary-accent) 18%, transparent) !important;
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+}
+
+/* 鍙充笂瑙掓搷浣滄寜閽尯 */
+.workspace-shell[data-color-mode="dark"] .workspace-actions .ghost-button {
+  background: rgba(255,255,255,0.05) !important;
+  border-color: var(--border-dark) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .workspace-actions .ghost-button:hover {
+  background: rgba(255,255,255,0.1) !important;
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .workspace-actions .status-chip {
+  background: rgba(180, 35, 24, 0.15) !important;
+  border-color: rgba(180, 35, 24, 0.3) !important;
+  color: #fca5a5 !important;
+}
+.workspace-shell[data-color-mode="dark"] .workspace-actions .status-chip.ok {
+  background: rgba(15, 123, 54, 0.15) !important;
+  border-color: rgba(15, 123, 54, 0.3) !important;
+  color: #86efac !important;
+}
+
+
+/* ========== 3. 涓夋爮闈㈡澘瀹瑰櫒 ========== */
+.workspace-shell[data-color-mode="dark"] .workspace-panel {
+  background: var(--surface-dark) !important;
+  backdrop-filter: blur(30px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(30px) saturate(1.2) !important;
+  border: 1px solid var(--border-dark) !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4) !important;
+  color: var(--text-dark) !important;
+  z-index: 10;
+  position: relative;
+}
+
+/* 鍒嗛殧鏉?*/
+.workspace-shell[data-color-mode="dark"] .panel-resizer::after {
+  background: rgba(255,255,255,0.08) !important;
+}
+.workspace-shell[data-color-mode="dark"] .panel-resizer.active::after,
+.workspace-shell[data-color-mode="dark"] .panel-resizer:hover::after {
+  background: var(--primary-accent) !important;
+}
+
+/* 灏忓睆渚ц竟鎶藉眽 */
+.workspace-shell[data-color-mode="dark"] .side-drawer-trigger {
+  background: rgba(18, 18, 26, 0.85) !important;
+  border-color: var(--border-dark) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .floating-drawer-backdrop {
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+.workspace-shell[data-color-mode="dark"] .floating-drawer {
+  background: rgba(18, 18, 26, 0.92) !important;
+  backdrop-filter: blur(30px) !important;
+  -webkit-backdrop-filter: blur(30px) !important;
+  border-left: 1px solid var(--border-dark) !important;
+  box-shadow: -16px 0 60px rgba(0,0,0,0.5) !important;
+}
+
+/* 閰嶇疆涓績鎶藉眽 */
+.workspace-shell[data-color-mode="dark"] .config-drawer {
+  background: rgba(12, 12, 18, 0.95) !important;
+  backdrop-filter: blur(30px) !important;
+  -webkit-backdrop-filter: blur(30px) !important;
+  border-left: 1px solid var(--border-dark) !important;
+  color: var(--text-dark) !important;
+}
+
+
+/* ========== 4. 鎵€鏈夊唴灞傜櫧鑹插崱鐗?鍖哄潡 鈫?娣辫壊閫忔槑 ========== */
+.workspace-shell[data-color-mode="dark"] .config-section,
+.workspace-shell[data-color-mode="dark"] .service-card,
+.workspace-shell[data-color-mode="dark"] .info-card,
+.workspace-shell[data-color-mode="dark"] .field-card,
+.workspace-shell[data-color-mode="dark"] .gallery-card,
+.workspace-shell[data-color-mode="dark"] .log-panel,
+.workspace-shell[data-color-mode="dark"] .result-editor,
+.workspace-shell[data-color-mode="dark"] .list-panel,
+.workspace-shell[data-color-mode="dark"] .detail-panel,
+.workspace-shell[data-color-mode="dark"] .theme-panel,
+.workspace-shell[data-color-mode="dark"] .preview-customization {
+  background: var(--surface-card) !important;
+  border-color: var(--border-dark) !important;
+  color: var(--text-dark) !important;
+}
+
+/* 鍗＄墖鍐呯殑 strong/鏍囬 */
+.workspace-shell[data-color-mode="dark"] .service-card strong,
+.workspace-shell[data-color-mode="dark"] .info-card strong,
+.workspace-shell[data-color-mode="dark"] .field-card strong,
+.workspace-shell[data-color-mode="dark"] .config-section strong,
+.workspace-shell[data-color-mode="dark"] .card-row strong {
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-group-header p,
+.workspace-shell[data-color-mode="dark"] .section-tip,
+.workspace-shell[data-color-mode="dark"] .field-help,
+.workspace-shell[data-color-mode="dark"] .field-key {
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .section-tip {
+  background: rgba(129, 140, 248, 0.08) !important;
+  border-color: rgba(129, 140, 248, 0.22) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .field-key {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-inline-status {
+  background: rgba(129, 140, 248, 0.08) !important;
+  border-color: rgba(129, 140, 248, 0.22) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-log-panel {
+  background: #0b1220 !important;
+  color: #dbe4f1 !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-color: var(--border-dark) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step strong {
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step span:last-child {
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-index {
+  background: rgba(129, 140, 248, 0.16) !important;
+  color: #c7d2fe !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-badge {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step.done .comic-workflow-badge {
+  background: rgba(34, 197, 94, 0.16) !important;
+  color: #86efac !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step.ready .comic-workflow-badge {
+  background: rgba(59, 130, 246, 0.16) !important;
+  color: #93c5fd !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .comic-workflow-step.review .comic-workflow-badge {
+  background: rgba(245, 158, 11, 0.16) !important;
+  color: #fcd34d !important;
+}
+
+
+/* ========== 5. 鎺掔増澶撮儴鏂囧瓧 ========== */
+.workspace-shell[data-color-mode="dark"] .panel-header h3,
+.workspace-shell[data-color-mode="dark"] .config-drawer-header h2,
+.workspace-shell[data-color-mode="dark"] .detail-header h4,
+.workspace-shell[data-color-mode="dark"] h2,
+.workspace-shell[data-color-mode="dark"] h3,
+.workspace-shell[data-color-mode="dark"] h4 {
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .panel-header p,
+.workspace-shell[data-color-mode="dark"] .config-drawer-header p,
+.workspace-shell[data-color-mode="dark"] .muted {
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .status-inline {
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .status-inline.success {
+  color: #86efac !important;
+}
+.workspace-shell[data-color-mode="dark"] .status-inline.pending {
+  color: #93c5fd !important;
+}
+.workspace-shell[data-color-mode="dark"] .status-inline.error {
+  color: #fca5a5 !important;
+}
+
+/* 鐘舵€佽姱鐗?*/
+.workspace-shell[data-color-mode="dark"] .status-chip {
+  background: rgba(180, 35, 24, 0.15) !important;
+  border-color: rgba(180, 35, 24, 0.3) !important;
+  color: #fca5a5 !important;
+}
+.workspace-shell[data-color-mode="dark"] .status-chip.ok {
+  background: rgba(15, 123, 54, 0.15) !important;
+  border-color: rgba(15, 123, 54, 0.3) !important;
+  color: #86efac !important;
+}
+
+
+/* ========== 6. 琛ㄥ崟杈撳叆妗?========== */
+.workspace-shell[data-color-mode="dark"] .field-group input,
+.workspace-shell[data-color-mode="dark"] .field-group textarea,
+.workspace-shell[data-color-mode="dark"] .field-group select,
+.workspace-shell[data-color-mode="dark"] .config-grid input,
+.workspace-shell[data-color-mode="dark"] .field-card.readonly input,
+.workspace-shell[data-color-mode="dark"] .info-card select,
+.workspace-shell[data-color-mode="dark"] input[type="text"]:not(.stepper-input),
+.workspace-shell[data-color-mode="dark"] input[type="url"],
+.workspace-shell[data-color-mode="dark"] input[type="password"],
+.workspace-shell[data-color-mode="dark"] input[type="number"]:not(.stepper-input),
+.workspace-shell[data-color-mode="dark"] textarea:not(.w-md-editor-text-input),
+.workspace-shell[data-color-mode="dark"] select {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid var(--border-strong) !important;
+  color: #e4e4e7 !important;
+  border-radius: 10px;
+  color-scheme: dark;
+}
+
+.workspace-shell[data-color-mode="dark"] select option,
+.workspace-shell[data-color-mode="dark"] select optgroup {
+  background-color: #161620 !important;
+  color: #f4f4f5 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] select option:checked,
+.workspace-shell[data-color-mode="dark"] select option:hover,
+.workspace-shell[data-color-mode="dark"] select option:focus {
+  background: #315fbb !important;
+  color: #ffffff !important;
+}
+.workspace-shell[data-color-mode="dark"] .field-group input:focus,
+.workspace-shell[data-color-mode="dark"] .field-group textarea:focus,
+.workspace-shell[data-color-mode="dark"] .config-grid input:focus,
+.workspace-shell[data-color-mode="dark"] input:focus:not(.w-md-editor-text-input):not(.stepper-input),
+.workspace-shell[data-color-mode="dark"] textarea:focus:not(.w-md-editor-text-input),
+.workspace-shell[data-color-mode="dark"] select:focus {
+  border-color: var(--primary-accent) !important;
+  box-shadow: 0 0 0 3px var(--primary-glow) !important;
+}
+
+/* Exclude MDEditor overlay textarea from generic dark-mode focus glow. */
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor-text-input:focus {
+  border: none !important;
+  outline: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .editor-wrap textarea:focus {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor-content:focus-within,
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor-area:focus-within,
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor-text:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+}
+.workspace-shell[data-color-mode="dark"] .field-group input::placeholder,
+.workspace-shell[data-color-mode="dark"] .field-group textarea::placeholder,
+.workspace-shell[data-color-mode="dark"] input::placeholder,
+.workspace-shell[data-color-mode="dark"] textarea:not(.w-md-editor-text-input)::placeholder {
+  color: rgba(161, 161, 170, 0.5) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .quantity-stepper {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: var(--border-strong) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .quantity-stepper:focus-within {
+  border-color: var(--primary-accent) !important;
+  box-shadow: 0 0 0 3px var(--primary-glow) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .stepper-btn {
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .stepper-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--primary-accent) 14%, transparent) !important;
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .stepper-input {
+  background: transparent !important;
+  color: #e4e4e7 !important;
+  border-left-color: rgba(255, 255, 255, 0.12) !important;
+  border-right-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .stepper-hint {
+  color: var(--text-muted) !important;
+}
+
+/* label span 鏍囩鏂囧瓧 */
+.workspace-shell[data-color-mode="dark"] .field-group label span,
+.workspace-shell[data-color-mode="dark"] .field-label {
+  color: var(--text-muted) !important;
+}
+
+/* range 鏁板€艰緭鍏ユ */
+.workspace-shell[data-color-mode="dark"] .range-value-input {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: var(--border-strong) !important;
+  color: #e4e4e7 !important;
+}
+.workspace-shell[data-color-mode="dark"] .range-value-input:focus {
+  border-color: var(--primary-accent) !important;
+  box-shadow: 0 0 0 3px var(--primary-glow) !important;
+}
+
+/* tuning 琛屾爣绛?*/
+.workspace-shell[data-color-mode="dark"] .tuning-row-label,
+.workspace-shell[data-color-mode="dark"] .range-label-row {
+  color: var(--text-muted) !important;
+}
+
+/* tuning 鍒嗛殧绾?*/
+.workspace-shell[data-color-mode="dark"] .tuning-divider {
+  background: var(--border-dark) !important;
+}
+
+/* range 婊戝潡杞ㄩ亾 */
+.workspace-shell[data-color-mode="dark"] .range-field input[type="range"] {
+  accent-color: var(--primary-accent) !important;
+}
+
+/* color field */
+.workspace-shell[data-color-mode="dark"] .color-field span {
+  color: var(--text-muted) !important;
+}
+
+
+/* ========== 7. 涓婚閫夋嫨闈㈡澘 ========== */
+.workspace-shell[data-color-mode="dark"] .theme-tabs {
+  gap: 6px;
+}
+.workspace-shell[data-color-mode="dark"] .theme-tab {
+  background: rgba(255,255,255,0.04) !important;
+  color: var(--text-muted) !important;
+  border: 1px solid var(--border-dark) !important;
+}
+.workspace-shell[data-color-mode="dark"] .theme-tab.active {
+  background: color-mix(in srgb, var(--primary-accent) 18%, transparent) !important;
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+  border-color: color-mix(in srgb, var(--primary-accent) 36%, transparent) !important;
+  box-shadow: none !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .theme-pill {
+  background: rgba(255,255,255,0.04) !important;
+  border-color: var(--border-strong) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .theme-pill.active {
+  border-color: var(--primary-accent) !important;
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+  background: color-mix(in srgb, var(--primary-accent) 12%, transparent) !important;
+  box-shadow: 0 0 16px var(--primary-glow) !important;
+}
+.workspace-shell[data-color-mode="dark"] .theme-pill.cloud {
+  border-color: var(--border-strong) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .theme-pill.cloud.active {
+  border-color: var(--primary-accent) !important;
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+  background: color-mix(in srgb, var(--primary-accent) 14%, transparent) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .theme-note {
+  background: rgba(255,255,255,0.03) !important;
+  border-color: var(--border-dark) !important;
+  color: var(--text-muted) !important;
+}
+
+
+/* ========== 8. 鎸夐挳娣辫壊閫傞厤 ========== */
+.workspace-shell[data-color-mode="dark"] .ghost-button {
+  background: rgba(255,255,255,0.05) !important;
+  border-color: var(--border-strong) !important;
+  color: var(--text-dark) !important;
+}
+.workspace-shell[data-color-mode="dark"] .ghost-button:hover:not(:disabled) {
+  background: rgba(255,255,255,0.1) !important;
+  border-color: rgba(129, 140, 248, 0.3) !important;
+  color: #fff !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .primary-button {
+  background: linear-gradient(135deg, #6366f1 0%, #818cf8 100%) !important;
+  border-color: rgba(255,255,255,0.1) !important;
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.3) !important;
+}
+.workspace-shell[data-color-mode="dark"] .primary-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.4) !important;
+}
+
+
+/* ========== 9. 鍒楄〃缁勪欢 ========== */
+.workspace-shell[data-color-mode="dark"] .list-heading {
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .list-item {
+  border-color: var(--border-dark) !important;
+  color: var(--text-dark) !important;
+}
+.workspace-shell[data-color-mode="dark"] .list-item:hover {
+  background: rgba(255,255,255,0.04) !important;
+}
+.workspace-shell[data-color-mode="dark"] .list-item strong {
+  color: #fff !important;
+}
+.workspace-shell[data-color-mode="dark"] .list-item span,
+.workspace-shell[data-color-mode="dark"] .list-item em {
+  color: var(--text-muted) !important;
+}
+
+
+/* ========== 10. MDEditor 娣辫壊閫傞厤 ========== */
+.workspace-shell[data-color-mode="dark"] .w-md-editor {
+  --color-canvas-default: transparent !important;
+  --color-border-default: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor {
+  box-shadow: inset 0 0 0 1px var(--border-dark) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .w-md-editor-text-pre > code {
+  color: #e4e4e7 !important;
+  font-size: 14px;
+}
+
+/* MDEditor uses textarea + pre/code overlay; keep input layer invisible to avoid duplicate text. */
+.workspace-shell[data-color-mode="dark"] .w-md-editor:not(.md-editor-no-highlight) .w-md-editor-text-input {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+  caret-color: #e4e4e7 !important;
+  font-size: 14px;
+}
+
+.workspace-shell[data-color-mode="dark"] .w-md-editor.md-editor-no-highlight .w-md-editor-text-input {
+  color: #e4e4e7 !important;
+  -webkit-text-fill-color: #e4e4e7 !important;
+  caret-color: #e4e4e7 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .w-md-editor-toolbar,
+.workspace-shell[data-color-mode="dark"] .editor-wrap .w-md-editor-toolbar {
+  background: rgba(255,255,255,0.03) !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .w-md-editor-toolbar li button {
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .w-md-editor-toolbar li button:hover {
+  color: #fff !important;
+  background: rgba(255,255,255,0.08) !important;
+}
+
+
+/* ========== 11. 棰勮鍖哄煙 ========== */
+.workspace-shell[data-color-mode="dark"] .preview-stage {
+  background: rgba(255,255,255,0.02) !important;
+  border-color: var(--border-dark) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .preview-toolbar {
+  border-color: var(--border-dark) !important;
+}
+.workspace-shell[data-color-mode="dark"] .preview-toolbar-meta {
+  color: var(--text-muted) !important;
+}
+
+/* 寰俊棰勮妗?鈥?淇濇寔鐧藉簳锛堟墍瑙佸嵆鎵€寰楋級 */
+.workspace-shell[data-color-mode="dark"] .wechat-preview {
+  background: #ffffff !important;
+  border-color: rgba(255,255,255,0.1) !important;
+  box-shadow: 0 0 0 8px rgba(255,255,255,0.03), 0 20px 60px rgba(0,0,0,0.5) !important;
+}
+.workspace-shell[data-color-mode="dark"] .wechat-preview .preview-theme-banner {
+  color: #334155 !important;
+}
+.workspace-shell[data-color-mode="dark"] .wechat-preview .wechat-html,
+.workspace-shell[data-color-mode="dark"] .wechat-preview .preview-local-article {
+  color: #1f2937 !important;
+}
+
+/* 鎶撳彇缁撴灉鐨?pre */
+.workspace-shell[data-color-mode="dark"] .result-editor pre {
+  color: #c4c4cc !important;
+}
+
+/* 鎽樿鍖哄潡 */
+.workspace-shell[data-color-mode="dark"] .summary-panel {
+  color: #a1a1aa !important;
+}
+
+
+/* ========== 12. runtime 淇℃伅鍗?========== */
+.workspace-shell[data-color-mode="dark"] .runtime-card {
+  background: rgba(255,255,255,0.04) !important;
+  border-color: var(--border-dark) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .runtime-card span {
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .runtime-card strong {
+  color: #fff !important;
+}
+
+/* ========== 12.1 閸ユ儳绨遍崡锛勫 ========== */
+.workspace-shell[data-color-mode="dark"] .gallery-card {
+  background: rgba(255,255,255,0.045) !important;
+  border-color: var(--border-dark) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+}
+
+.workspace-shell[data-color-mode="dark"] .gallery-strip {
+  background: rgba(255,255,255,0.025) !important;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.workspace-shell[data-color-mode="dark"] .gallery-strip img {
+  border-color: rgba(255,255,255,0.1) !important;
+  background: rgba(255,255,255,0.08) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .gallery-card .ghost-button.tiny {
+  background: rgba(255,255,255,0.07) !important;
+  border-color: rgba(255,255,255,0.1) !important;
+  color: #e4e4e7 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .gallery-card .ghost-button.tiny:hover:not(:disabled) {
+  background: rgba(129, 140, 248, 0.14) !important;
+  border-color: rgba(129, 140, 248, 0.35) !important;
+  color: #c7d2fe !important;
+}
+
+
+.workspace-shell[data-color-mode="dark"] .cover-preview-card {
+  background: rgba(255,255,255,0.045) !important;
+  border-color: var(--border-dark) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .cover-preview-card img {
+  background: rgba(255,255,255,0.06) !important;
+}
+/* ========== 13. 棰滆壊閫夋嫨鍦嗙偣 ========== */
+.workspace-shell[data-color-mode="dark"] .color-chip {
+  border-color: var(--border-strong) !important;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.3) !important;
+}
+.workspace-shell[data-color-mode="dark"] .color-chip.active {
+  border-color: var(--primary-accent) !important;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.3), 0 0 12px var(--primary-glow) !important;
+}
+
+
+/* ========== 14. QR 寮圭獥 / 妯℃€佹 ========== */
+.workspace-shell[data-color-mode="dark"] .qr-modal {
+  background: rgba(18, 18, 26, 0.95) !important;
+  backdrop-filter: blur(30px) !important;
+  border: 1px solid var(--border-dark) !important;
+  color: var(--text-dark) !important;
+}
+
+
+/* ========== 15. 婊氬姩鏉＄編鍖?========== */
+.workspace-shell[data-color-mode="dark"] ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.workspace-shell[data-color-mode="dark"] ::-webkit-scrollbar-track {
+  background: transparent;
+}
+.workspace-shell[data-color-mode="dark"] ::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+}
+.workspace-shell[data-color-mode="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+
+/* ========== 16. 涓婚鍒囨崲鎸夐挳 ========== */
+/* 娣辫壊妯″紡涓嬬殑鍒囨崲鎸夐挳 */
+.workspace-shell[data-color-mode="dark"] .theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: #e4e4e7;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  min-height: 32px;
+}
+.workspace-shell[data-color-mode="dark"] .theme-toggle-btn:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.25);
+  transform: scale(1.04);
+}
+
+/* 浜壊妯″紡涓嬬殑鍒囨崲鎸夐挳 */
+.workspace-shell[data-color-mode="light"] {
+  color-scheme: light;
+}
+
+.workspace-shell[data-color-mode="light"] .theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: rgba(255, 255, 255, 0.6);
+  color: #334155;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  min-height: 32px;
+}
+.workspace-shell[data-color-mode="light"] .theme-toggle-btn:hover {
+  background: #ffffff;
+  border-color: rgba(79, 70, 229, 0.25);
+  color: #4f46e5;
+  transform: scale(1.04);
+}
+
+/* ========== 17. 浜壊妯″紡 鈥?骞虫粦杩囨浮 ========== */
+.workspace-shell {
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.workspace-shell .workspace-panel,
+.workspace-shell .workspace-topbar {
+  transition: background 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+/* ========== 18. 鏆楄壊妯″紡 鈥?缂栬緫鍣ㄦ爣棰樻爮閫傞厤 ========== */
+.workspace-shell[data-color-mode="dark"] .editor-unified-header {
+  border-bottom-color: rgba(255,255,255,0.06);
+}
+.workspace-shell[data-color-mode="dark"] .editor-meta-item {
+  border-color: rgba(148, 163, 184, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: #cbd5e1;
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-card {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-label {
+  color: #71717a;
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-btn {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #a1a1aa;
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-btn:hover {
+  border-color: var(--primary-accent);
+  background: color-mix(in srgb, var(--primary-accent) 16%, transparent);
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff);
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-btn.image {
+  border-color: rgba(34, 211, 238, 0.32);
+  background: rgba(34, 211, 238, 0.08);
+  color: #67e8f9;
+}
+.workspace-shell[data-color-mode="dark"] .editor-snippet-btn.image:hover {
+  border-color: rgba(34, 211, 238, 0.58);
+  background: rgba(34, 211, 238, 0.14);
+  color: #a5f3fc;
+}
+.workspace-shell[data-color-mode="dark"] .editor-hint {
+  color: #52525b;
+}
+.workspace-shell[data-color-mode="dark"] .editor-action-btn {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.08);
+  color: #a1a1aa;
+}
+.workspace-shell[data-color-mode="dark"] .editor-action-btn:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: var(--primary-accent);
+  color: var(--primary-accent);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--primary-accent) 20%, transparent);
+}
+.workspace-shell[data-color-mode="dark"] .editor-action-btn.danger:hover {
+  border-color: #ef4444;
+  color: #f87171;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.15);
+}
+
+/* ========== 19. 鏆楄壊妯″紡 鈥?棰勮鏍囬鏍忛€傞厤 ========== */
+.workspace-shell[data-color-mode="dark"] .preview-unified-header {
+  border-bottom-color: rgba(255,255,255,0.06);
+}
+.workspace-shell[data-color-mode="dark"] .preview-theme-chip {
+  border-color: color-mix(in srgb, var(--primary-accent) 36%, transparent);
+  background: color-mix(in srgb, var(--primary-accent) 14%, transparent);
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff);
+}
+.workspace-shell[data-color-mode="dark"] .preview-hint {
+  color: #52525b;
+}
+.workspace-shell[data-color-mode="dark"] .preview-divider {
+  background: rgba(255,255,255,0.1);
+}
+.workspace-shell[data-color-mode="dark"] .preview-status-bar .status-inline {
+  color: #71717a;
+}
+.workspace-shell[data-color-mode="dark"] .preview-copy-statuses .status-inline {
+  color: #86efac !important;
+}
+
+/* ========== 19. 鏆楄壊妯″紡 鈥?璁惧澶栧３閫傞厤 ========== */
+/* 鏆楄壊棰勮鑸炲彴鑳屾櫙 */
+.workspace-shell[data-color-mode="dark"] .preview-stage {
+  background: rgba(10, 10, 20, 0.5);
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+/* 鏆楄壊鎵嬫満澶栧３ */
+.workspace-shell[data-color-mode="dark"] .phone-frame {
+  background: #0a0a14;
+  border-color: #1e1e30;
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.04) inset,
+    0 30px 60px rgba(0, 0, 0, 0.5),
+    0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.workspace-shell[data-color-mode="dark"] .phone-notch-bar {
+  background: #111118;
+}
+.workspace-shell[data-color-mode="dark"] .phone-time {
+  color: #e4e4e7;
+}
+.workspace-shell[data-color-mode="dark"] .phone-notch {
+  background: #0a0a14;
+}
+.workspace-shell[data-color-mode="dark"] .phone-status-icons {
+  color: #e4e4e7;
+}
+.workspace-shell[data-color-mode="dark"] .phone-screen {
+  background: #111118;
+}
+.workspace-shell[data-color-mode="dark"] .phone-screen .wechat-preview.mobile {
+  background: #111118;
+}
+.workspace-shell[data-color-mode="dark"] .phone-home-bar {
+  background: #111118;
+}
+.workspace-shell[data-color-mode="dark"] .phone-home-indicator {
+  background: #e4e4e7;
+  opacity: 0.15;
+}
+
+/* 鏆楄壊娴忚鍣ㄥ澹?*/
+.workspace-shell[data-color-mode="dark"] .browser-frame {
+  background: #111118;
+  border-color: rgba(255,255,255,0.08);
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.5),
+    0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.workspace-shell[data-color-mode="dark"] .browser-toolbar {
+  background: #0d0d15;
+  border-bottom-color: rgba(255,255,255,0.06);
+}
+.workspace-shell[data-color-mode="dark"] .browser-address-bar {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.08);
+  color: #71717a;
+}
+.workspace-shell[data-color-mode="dark"] .browser-viewport {
+  background: rgba(15, 15, 25, 0.6);
+}
+.workspace-shell[data-color-mode="dark"] .browser-viewport .wechat-preview.desktop {
+  background: #111118;
+  border-color: rgba(255,255,255,0.06);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   配置中心模态框 — 暗色模式适配
+   全面替代原来靠右侧的 config-drawer 暗色规则
+═══════════════════════════════════════════════════════════ */
+
+/* 背景遮罩：加深滤镜 */
+.workspace-shell[data-color-mode="dark"] .config-modal-backdrop {
+  background: rgba(4, 4, 10, 0.72) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+/* 模态框主体：深色玻璃态 */
+.workspace-shell[data-color-mode="dark"] .config-modal {
+  background: rgba(14, 14, 22, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.6),
+    0 8px 24px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+/* 顶部装饰渐变线：更亮一点 */
+.workspace-shell[data-color-mode="dark"] .config-modal::before {
+  opacity: 1 !important;
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 60%, #c4b5fd 100%) !important;
+}
+
+/* 标题区 */
+.workspace-shell[data-color-mode="dark"] .config-modal-header h2 {
+  color: #f4f4f5 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-modal-header p {
+  color: var(--text-muted) !important;
+}
+
+/* 关闭按钮 */
+.workspace-shell[data-color-mode="dark"] .config-modal-close {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .config-modal-close:hover {
+  background: rgba(239, 68, 68, 0.15) !important;
+  border-color: rgba(239, 68, 68, 0.35) !important;
+  color: #f87171 !important;
+}
+
+/* Tab 导航栏 */
+.workspace-shell[data-color-mode="dark"] .config-modal-tabs {
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Tab 按钮 — 未激活 */
+.workspace-shell[data-color-mode="dark"] .config-tab-btn {
+  color: var(--text-muted) !important;
+}
+.workspace-shell[data-color-mode="dark"] .config-tab-btn:hover {
+  color: #e4e4e7 !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Tab 按钮 — 激活 */
+.workspace-shell[data-color-mode="dark"] .config-tab-btn.active {
+  color: color-mix(in srgb, var(--primary-accent) 56%, #ffffff) !important;
+  border-bottom-color: var(--primary-accent) !important;
+  background: color-mix(in srgb, var(--primary-accent) 12%, transparent) !important;
+}
+
+/* 内容区滚动条 */
+.workspace-shell[data-color-mode="dark"] .config-modal-body {
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent !important;
+}
+
+/* 分区操作栏 */
+.workspace-shell[data-color-mode="dark"] .config-section-bar {
+  background: rgba(129, 140, 248, 0.06) !important;
+  border-color: rgba(129, 140, 248, 0.18) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-section-label {
+  color: #f4f4f5 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-section-path {
+  color: rgba(161, 161, 170, 0.6) !important;
+}
+
+/* config-group 分组标题 */
+.workspace-shell[data-color-mode="dark"] .config-group-header strong {
+  color: #e4e4e7 !important;
+}
+
+/* ── 字段卡片 — 暗色模式 ── */
+.workspace-shell[data-color-mode="dark"] .config-field-card {
+  background: rgba(255, 255, 255, 0.035) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-card:focus-within {
+  border-color: var(--primary-accent) !important;
+  box-shadow: 0 0 0 3px var(--primary-glow) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-top strong {
+  color: #e4e4e7 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-env-key {
+  color: #c7d2fe !important;
+  background: rgba(129, 140, 248, 0.12) !important;
+  border-color: rgba(129, 140, 248, 0.25) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-card > span {
+  color: var(--text-muted) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-card input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #e4e4e7 !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-card input:disabled {
+  background: rgba(255, 255, 255, 0.02) !important;
+  color: rgba(161, 161, 170, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+.workspace-shell[data-color-mode="dark"] .config-field-card input::placeholder {
+  color: rgba(161, 161, 170, 0.35) !important;
+}
+

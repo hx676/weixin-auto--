@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "slug": "测试",
+  "title": "测试",
+  "provider": "auto",
+  "art": "ligne-claire",
+  "tone": "neutral",
+  "layout": "standard",
+  "aspect": "3:4",
+  "language": "zh",
+  "stage": "analysis",
+  "pageCount": 5,
+  "imageCount": 0,
+  "sourcePath": "E:\\2026\\公众号排版助手\\comic\\测试\\source-测试.md",
+  "characterReferencePath": "E:\\2026\\公众号排版助手\\comic\\测试\\characters\\characters.png",
+  "createdAt": "2026-04-22T11:48:40.958Z",
+  "updatedAt": "2026-04-22T11:49:49.379Z"
+}

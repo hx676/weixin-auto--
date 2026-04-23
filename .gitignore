@@ -1,0 +1,26 @@
+node_modules/
+dist/
+dist-electron/
+.vite/
+.dev-out.txt
+.dev-err.txt
+.env.local
+# secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# runtime temp
+temp-debug/
+
+# nested skill local env/cache
+skills/**/.env
+skills/**/.cache.json
+.baoyu-skills/
+
+# temp artifacts
+temp-*.png
+

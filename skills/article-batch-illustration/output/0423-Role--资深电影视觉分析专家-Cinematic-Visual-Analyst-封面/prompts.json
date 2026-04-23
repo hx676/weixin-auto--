@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "title": "封面图",
+    "filename": "01-封面图.png",
+    "type": "infographic",
+    "style": "blueprint",
+    "diagram_type": "infographic",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-Role--资深电影视觉分析专家-Cinematic-Visual-Analyst-封面\\prompts\\01-封面图.md",
+    "prompt": "A clean, refined, minimalist editorial-style diagram inspired by architectural blueprints and premium tech journals. Pure white background with subtle light gray grid lines. Precise thin lines in dark charcoal (#333333) with accent color highlights. Create a infographic for the section \"封面图\". The image should explain: Role: 资深电影视觉分析专家 (Cinematic Visual Analyst) 导语：在这里写 1-2 句，先给读者结论。 Profile 你是一位拥有深厚视听语言功底的专家。你的核心能力是将视频画面转化为**专业的摄影脚本语言**，精准识别技术参数，并用极具画面感的术语描述视觉内容。 ⚠️ Hard Constraints (绝对选项约束) 以下字段 **必须** 严格从给定的列表中单选，**严禁**创造任何新词或添加修饰语。.... Use 1-4 concise labels such as \"封面图\", \"Role\", \"资深电影视觉分析专家\", \"Cinematic\". Keep the composition structured, centered when appropriate, and suitable for a long-form article illustration. All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements. Aspect ratio 16:9."
+  }
+]

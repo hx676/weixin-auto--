@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "slug": "未命名知识漫画",
+  "title": "未命名知识漫画",
+  "provider": "auto",
+  "art": "ligne-claire",
+  "tone": "neutral",
+  "layout": "standard",
+  "aspect": "3:4",
+  "language": "auto",
+  "stage": "analysis",
+  "pageCount": 7,
+  "imageCount": 0,
+  "sourcePath": "E:\\2026\\公众号排版助手\\comic\\未命名知识漫画\\source-未命名知识漫画.md",
+  "characterReferencePath": "E:\\2026\\公众号排版助手\\comic\\未命名知识漫画\\characters\\characters.png",
+  "createdAt": "2026-04-22T11:08:04.811Z",
+  "updatedAt": "2026-04-22T11:08:14.856Z"
+}

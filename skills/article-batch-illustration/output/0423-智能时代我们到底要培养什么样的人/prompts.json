@@ -1,0 +1,62 @@
+[
+  {
+    "index": 1,
+    "title": "1. 崩塌的“三根支柱”",
+    "filename": "01-scene-1-崩塌的三根支柱.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\01-scene-1-崩塌的三根支柱.md",
+    "prompt": "1. 崩塌的“三根支柱” - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 我们这一代人，从小被反复灌输的底层逻辑其实很简单： **好成绩 = 好学校 = 好工作。** 这三根支柱，撑起了无数普通人对未来的**确定性**想象。 可就在 AI 野蛮生长的这个春天，我越来越强烈地感受到：这几根柱子，不是松动了，而是在塌。 曾经被奉为圭臬的路径——刷题、升学、证书、履历——依然有用，但它不再像过去那样天然构成优势。越来越多的公司开始把目光投向那些更早接触技术、更早动手、更早表达的人。写代码不再只是苦哈哈地背语法、记规范，它开始变成一种和 AI 协作的能力：靠理解、靠审美、靠判断，靠你与工具之间那...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 1\n- 崩塌的\n- 三根支柱\n- 我们这一代人\n- 从小被反复灌输的底层逻辑\n- 其实很简单\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  },
+  {
+    "index": 2,
+    "title": "2. 我在找“翻译官”，市场却在给我“练习生”",
+    "filename": "02-scene-2-我在找翻译官市场却在给我练习生.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\02-scene-2-我在找翻译官市场却在给我练习生.md",
+    "prompt": "2. 我在找“翻译官”，市场却在给我“练习生” - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 再回到我自己的招聘问题。 我想找的，不是一个普通意义上的运营。 我要找的是一个能把下面这几件事真正串起来的人： - IP 的内容表达 - AI 产品的逻辑理解 - 用户的感知与增长 说得更直白一点，我想找的是一个**翻译官**。 而这个“翻译官”，本质上恰恰就是上面那个公式的具象化： 他要先能定义问题——知道用户到底卡在哪，产品真正的价值落点在哪； 他还要会驾驭 AI 工具链——不是把 AI 当噱头，而是真能拿它来提效、拆解、验证、生成、协同； 最后，他还得有审美和判断力——知道什么该讲，什么不该讲，什么值得放大，...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 2\n- 我在找\n- 翻译官\n- 市场却在给我\n- 练习生\n- 再回到我自己的招聘问题\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  },
+  {
+    "index": 3,
+    "title": "3. 一场对旧秩序的“用脚投票”",
+    "filename": "03-scene-3-一场对旧秩序的用脚投票.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\03-scene-3-一场对旧秩序的用脚投票.md",
+    "prompt": "3. 一场对旧秩序的“用脚投票” - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 现在最剧烈的变化，不只是技术更新，而是人才逻辑在重写。 越来越多的年轻人开始不再把“拿到一个标准答案”当成唯一目标，而是更早地去接触工具、做作品、试产品、找场景。他们不一定有最漂亮的学历路径，但他们身上往往有一种未经旧体系完全驯化的生命力：敢试、敢错、敢直接下场。 这其实是一种“用脚投票”。 一部分人已经开始借助 AI 撬动世界、表达自己、制造产品；另一部分人还在被要求背诵那些 AI 一秒钟就能生成无数遍的标准答案。 这种错位，才是最让人焦虑的地方。 于是市场上出现了一种非常微妙的情绪： 所有人都在寻找确定性，但所...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 3\n- 一场对旧秩序的\n- 用脚投票\n- 现在最剧烈的变化\n- 不只是技术更新\n- 而是人才逻辑在重写\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  },
+  {
+    "index": 4,
+    "title": "4. 考研还是创业？别在实验室里等海啸",
+    "filename": "04-scene-4-考研还是创业别在实验室里等海啸.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\04-scene-4-考研还是创业别在实验室里等海啸.md",
+    "prompt": "4. 考研还是创业？别在实验室里等海啸 - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 前段时间，一个大学的朋友问我： **“现在这形势，我是该拼命保研，还是去OPC创业？”** 我当时脑子里冒出的不是鸡汤，而是一个更直接的问题： **你到底是想在岸上研究海，还是想下海冲浪？** 如果选择继续读书，是因为你真的热爱问题、热爱研究、热爱那些需要长期坐冷板凳才能看见答案的事，那当然值得坚持。 但如果你只是把考研当作继续延迟进入现实、继续躲在旧路径里的缓冲区，那我觉得最好早点清醒。 因为 AI 时代最残酷的一点就在于： 很多知识依旧重要，但**知识的价值，越来越取决于它能否快速进入现实、解决问题、形成反馈。...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 4\n- 考研还是创业\n- 别在实验室里等海啸\n- 前段时间\n- 一个大学的朋友问我\n- 现在这形势\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  },
+  {
+    "index": 5,
+    "title": "5. 我所谓的“错配”，本质上是时代换挡下的认知滞后",
+    "filename": "05-scene-5-我所谓的错配本质上是时代换挡下的认知滞后.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\05-scene-5-我所谓的错配本质上是时代换挡下的认知滞后.md",
+    "prompt": "5. 我所谓的“错配”，本质上是时代换挡下的认知滞后 - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 复盘到这里，我终于看清了自己那种无力感到底从哪来。 我曾经把它简单理解成“招聘错配”——市场不对、人不对、岗位不对。 但现在回头看，这种错配并不只是一个招聘问题，它更像是一个时代换挡时的认知滞后。 一方面，我确实在寻找那种能突破旧规则、身上带着“新物种”基因的人； 但另一方面，我有时候还是会下意识地借用旧时代的筛选方式去理解他们。 这不是多严重的错误，更像是一种惯性。 旧世界运行了太久，我们都难免会带着它的语言、它的标准、它的秩序感，去判断一个已经开始变化的新世界。 到这里我才明白，我不是完全招错了方向，而是我真正...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 5\n- 我所谓的\n- 错配\n- 本质上是时代换挡下的认知\n- 滞后\n- 复盘到这里\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  },
+  {
+    "index": 6,
+    "title": "6.那种“不为什么的坚持”",
+    "filename": "06-scene-6那种不为什么的坚持.png",
+    "type": "scene",
+    "style": "warm",
+    "diagram_type": "scene",
+    "prompt_file": "E:\\2026\\公众号排版助手\\skills\\article-batch-illustration\\output\\0423-智能时代我们到底要培养什么样的人\\prompts\\06-scene-6那种不为什么的坚持.md",
+    "prompt": "6.那种“不为什么的坚持” - Atmospheric Scene\n\nFOCAL POINT: visualize the underlying concept of this section, not a literal metaphor: 说到底，这种深深的无力感，来自我们对确定性的执念。 我们总想找到一个万全之策，一个必赢的局，一个不会出错的答案。 可这个时代最确定的事，恰恰就是：**不确定性本身。** 我当然也会有判断偏差，也会在招聘里碰壁，也会在“想找一个关键的人”这件事上，夹杂着自己的焦虑和期待。 但这并不妨碍我越来越相信一件事： **“少一些功利主义的追求，多一些不为什么的坚持。”** 准备考研的孩子，如果你是因为纯粹的学术热爱，那就去坚持； 准备创业的孩子，如果你是因为真的想解决问题、真的想改变点什么，那就去折腾。 在这个 AI 野蛮生长...\nATMOSPHERE: warm, calm, article-friendly scene with strong information focus\nMOOD: thoughtful, explanatory, approachable\nCOLOR TEMPERATURE: match the selected style palette\n\nLABELS:\n- 6\n- 那种\n- 不为什么的坚持\n- 说到底\n- 这种深深的无力感\n- 来自我们对确定性的执念\n\nCOLORS:\n- Primary: terracotta #D97757\n- Secondary: warm beige #F5E9DA\n- Accent: olive #94A37D\n- Background: soft cream #FFF8F1\n\nSTYLE:\n- Friendly editorial illustration with warm palette and soft transitions.\n- Inviting, human-centered visual tone while keeping information structure clear.\n- Use gentle shapes and subtle depth, not realistic photography.\n- All text, labels, and annotations MUST be primarily in Simplified Chinese. Use concise Chinese keywords, keep typography clean, and avoid photorealistic elements.\n\nASPECT: 16:9"
+  }
+]
